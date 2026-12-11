@@ -1,0 +1,47 @@
+{
+  "checked_on": "2026-12-11",
+  "source": "https://d3qxrkstq9nhbt.cloudfront.net/pricing",
+  "source_type": "public merchant page reached through an existing affiliate entrance",
+  "status": "displayed public terms; no checkout, purchase, speed or refund test",
+  "monthly_cny": [
+    {
+      "name": "基础",
+      "price": 38.88,
+      "devices": 1,
+      "merchant_bandwidth_mbps": 30
+    },
+    {
+      "name": "标准",
+      "price": 58.88,
+      "devices": 2,
+      "merchant_bandwidth_mbps": 200
+    },
+    {
+      "name": "专业",
+      "price": 98.88,
+      "devices": 5,
+      "merchant_bandwidth_mbps": 500
+    }
+  ],
+  "yearly_cny": [
+    {
+      "name": "基础",
+      "price": 365.88
+    },
+    {
+      "name": "标准",
+      "price": 528.88
+    },
+    {
+      "name": "专业",
+      "price": 888.88
+    }
+  ],
+  "public_refund_days": 15,
+  "weekly_card_refund_days": 3,
+  "notes": [
+    "Bandwidth fields are merchant claims, not independently measured results.",
+    "Displayed annual prices are total annual payments, not monthly installments.",
+    "No final affiliate destination was modified."
+  ]
+}
